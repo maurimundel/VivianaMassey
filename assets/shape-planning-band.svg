@@ -1,0 +1,9 @@
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1fd1ae"/>
+      <stop offset="100%" stop-color="#24536A"/>
+    </linearGradient>
+  </defs>
+  <path d="M-100,0 L420,0 C620,120 560,300 380,420 C210,535 260,700 500,780 C650,835 780,860 900,900 L-100,900 Z" fill="url(#waveGradient)"/>
+</svg>
